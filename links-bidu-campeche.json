@@ -1,0 +1,48 @@
+{
+  "name": "Bidu Campeche",
+  "title": "Percussionista · Samba & Choro",
+  "tagline": "Aprendi na roda, ao lado de grandes mestres — e é essa escola que levo para cada aula.",
+  "description": "Aulas de pandeiro e percussão brasileira online e presenciais — estou todos os meses no Rio, em São Paulo e em Porto Alegre.",
+  "cities": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Porto Alegre"
+  ],
+  "online": "Online para o mundo",
+  "whatsapp": "+55 21 96635-6560",
+  "whatsapp_number": "5521966356560",
+  "instagram": "@biducampeche",
+  "links": [
+    {
+      "label": "Aulas de pandeiro — online e presenciais",
+      "badge": "WhatsApp",
+      "description": "Aulas individuais pelo WhatsApp — online para qualquer lugar e presenciais no Rio, em São Paulo e em Porto Alegre, do primeiro toque ao swing da roda.",
+      "url": "https://wa.me/5521966356560?text=Ol%C3%A1%2C%20Bidu!%20Quero%20saber%20mais%20sobre%20as%20aulas%20online%20de%20pandeiro."
+    },
+    {
+      "label": "Superprof France",
+      "badge": "France · €35/h",
+      "description": "Cours de pandeiro et percussions brésiliennes en ligne, en portugais avec traduction en français.",
+      "url": "https://www.superprof.fr/percussions-bresiliennes-samba-batucada-choro-percussionniste-rio-janeiro.html"
+    },
+    {
+      "label": "Brazilian Groove Experience",
+      "badge": "€120/mês",
+      "description": "Monthly deep-dive into Brazilian rhythm for musicians abroad — 4 sessions a month applying samba and choro grooves to your instrument.",
+      "url": "https://wa.me/5521966356560?text=Hi%20Bidu!%20I%27d%20like%20to%20know%20more%20about%20the%20Brazilian%20Groove%20Experience."
+    },
+    {
+      "label": "Shows, rodas e workshops",
+      "badge": "Shows & contato",
+      "description": "Apresentações, oficinas e projetos culturais — fale comigo pelo WhatsApp.",
+      "url": "https://wa.me/5521966356560?text=Ol%C3%A1%2C%20Bidu!%20Quero%20conversar%20sobre%20shows%20e%20workshops."
+    },
+    {
+      "label": "Instagram",
+      "badge": "@biducampeche",
+      "description": "Rodas, bastidores, vídeos de aula e shows.",
+      "url": "https://www.instagram.com/biducampeche"
+    }
+  ],
+  "footer": "Rio de Janeiro — São Paulo — Porto Alegre · Aulas online para o Brasil e a Europa"
+}
