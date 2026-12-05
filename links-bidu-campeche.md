@@ -29,6 +29,12 @@ Percussionista e educador musical brasileiro. Aprendi na roda e levei o samba e 
 
 Paulinho da Viola · Elza Soares · Monarco · Nelson Sargento · Wilson Moreira · Teresa Cristina · Paulo César Pinheiro
 
+## Site oficial — em francês
+
+Concertos, vídeos, discografia, cursos e percurso — samba, choro e percussão brasileira, do Brasil à França.
+
+<https://bidu-campeche.magicswan15.chatgpt.site>
+
 ## Links (ordem comercial)
 
 ### 1. Aulas individuais de percussão — internacionais, €35/aula
