@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://biducampeche.github.io/links-bidu-campeche/sitemap.xml

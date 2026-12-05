@@ -1,6 +1,6 @@
-# Bidu Campeche — Links
+# Bidu Campeche — Links (v2)
 
-Percussionista · Samba & Choro
+Percussionista · Samba & Choro / Percussionniste · Samba & Choro / Percussionist · Samba & Choro
 
 > Aprendi na roda, ao lado de grandes mestres — e é essa escola que levo para cada aula.
 
@@ -11,37 +11,59 @@ Aulas de pandeiro e percussão brasileira online e presenciais — estou todos o
 - Porto Alegre
 - Online para o mundo
 
-## Links
+A página existe em português, francês e inglês (seletor no topo, detecção automática do idioma do navegador).
 
-### Aulas de pandeiro — online e presenciais (WhatsApp)
+## Vídeo em destaque — Varanda Acústica #5, “Mulheres”
+
+Toninho Geraes canta “Mulheres”, composição própria imortalizada na voz de Martinho da Vila, um clássico do samba brasileiro. Encontro intimista do projeto Varanda Acústica, da TAS Records, em parceria com Dudu Oliveira — em um cenário único, com vista privilegiada para o Rio de Janeiro.
+
+- Toninho Geraes (voz) · Dudu Oliveira (flauta) · Bidu Campeche (percussão)
+- Título no YouTube: “Women - Dudu Oliveira & Toninho Geraes | Acoustic Porch #5”
+- <https://youtu.be/ba6sdtf-8m4?is=2BKEpNNvl9mqaiIy>
+
+Gostou desse groove? Aprenda com quem toca nessa roda — aulas e contratações pelo WhatsApp.
+
+## Trajetória
+
+Percussionista e educador musical brasileiro. Aprendi na roda e levei o samba e o choro para a Europa, com apresentações no Clube do Choro de Paris. Atuo em shows, gravações, oficinas e educação musical, e participei do projeto Choros Imortais, lançado pela Biscoito Fino.
+
+Paulinho da Viola · Elza Soares · Monarco · Nelson Sargento · Wilson Moreira · Teresa Cristina · Paulo César Pinheiro
+
+## Links (ordem comercial)
+
+### 1. Aulas individuais de percussão — internacionais, €35/aula
+
+Superprof France — cours de pandeiro et percussions brésiliennes en ligne, en portugais avec traduction en français.
+
+<https://www.superprof.fr/percussions-bresiliennes-samba-batucada-choro-percussionniste-rio-janeiro.html>
+
+### 2. Brazilian Groove Experience — €120/mês
+
+Imersão mensal no ritmo brasileiro para músicos de fora — 4 encontros por mês aplicando os grooves de samba e choro ao seu instrumento.
+
+<https://wa.me/5521966356560?text=Ol%C3%A1%2C%20Bidu!%20Quero%20saber%20mais%20sobre%20o%20Brazilian%20Groove%20Experience.>
+
+### 3. Aulas de pandeiro — Brasil
 
 Aulas individuais pelo WhatsApp — online para qualquer lugar e presenciais no Rio, em São Paulo e em Porto Alegre, do primeiro toque ao swing da roda.
 
 <https://wa.me/5521966356560?text=Ol%C3%A1%2C%20Bidu!%20Quero%20saber%20mais%20sobre%20as%20aulas%20online%20de%20pandeiro.>
 
-### Superprof France — France · €35/h
-
-Cours de pandeiro et percussions brésiliennes en ligne, en portugais avec traduction en français.
-
-<https://www.superprof.fr/percussions-bresiliennes-samba-batucada-choro-percussionniste-rio-janeiro.html>
-
-### Brazilian Groove Experience — €120/mês
-
-Monthly deep-dive into Brazilian rhythm for musicians abroad — 4 sessions a month applying samba and choro grooves to your instrument.
-
-<https://wa.me/5521966356560?text=Hi%20Bidu!%20I%27d%20like%20to%20know%20more%20about%20the%20Brazilian%20Groove%20Experience.>
-
-### Shows, rodas e workshops
+### 4. Shows, rodas e workshops
 
 Apresentações, oficinas e projetos culturais — fale comigo pelo WhatsApp.
 
 <https://wa.me/5521966356560?text=Ol%C3%A1%2C%20Bidu!%20Quero%20conversar%20sobre%20shows%20e%20workshops.>
 
-### Instagram
+### 5. Redes sociais e conteúdo audiovisual
 
-@biducampeche — rodas, bastidores, vídeos de aula e shows.
+Instagram — @biducampeche — rodas, bastidores, vídeos de aula e shows.
 
 <https://www.instagram.com/biducampeche>
+
+YouTube — Varanda Acústica: “Mulheres” — Toninho Geraes & Dudu Oliveira, com Bidu Campeche na percussão.
+
+<https://youtu.be/ba6sdtf-8m4?is=2BKEpNNvl9mqaiIy>
 
 ---
 
